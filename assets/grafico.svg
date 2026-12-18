@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 478" font-family="sans-serif">
+<rect width="760" height="478" fill="#0b0f17"/>
+<text x="36" y="44" font-size="24" font-weight="bold" fill="#e8edf5">ara1956 · Food Safety Temperature Log</text>
+<rect x="204.0" y="64" width="264.0" height="382" fill="#ef4444" opacity="0.16"/>
+<text x="212.0" y="84" font-size="13" fill="#f87171">danger zone 5-60 C</text>
+<text x="36" y="104" font-size="14" fill="#9fb0c7">Chicken breast (cook)</text>
+<rect x="36" y="111" width="508.8" height="16" rx="8" fill="#4ade80"/>
+<text x="554.8" y="124" font-size="14" font-weight="bold" fill="#e8edf5">76 C · pass</text>
+<text x="36" y="150" font-size="14" fill="#9fb0c7">Ground beef (cook)</text>
+<rect x="36" y="157" width="470.4" height="16" rx="8" fill="#fb923c"/>
+<text x="516.4" y="170" font-size="14" font-weight="bold" fill="#e8edf5">68 C · fail</text>
+<text x="36" y="196" font-size="14" fill="#9fb0c7">Cold salad (cold-hold)</text>
+<rect x="36" y="203" width="160.8" height="16" rx="8" fill="#4ade80"/>
+<text x="206.8" y="216" font-size="14" font-weight="bold" fill="#e8edf5">3.5 C · pass</text>
+<text x="36" y="242" font-size="14" fill="#9fb0c7">Soup bain-marie (hot-hold)</text>
+<rect x="36" y="249" width="417.6" height="16" rx="8" fill="#ef4444"/>
+<text x="463.6" y="262" font-size="14" font-weight="bold" fill="#e8edf5">57 C · danger</text>
+<text x="36" y="288" font-size="14" fill="#9fb0c7">Milk jug (cold-hold)</text>
+<rect x="36" y="295" width="182.4" height="16" rx="8" fill="#ef4444"/>
+<text x="228.4" y="308" font-size="14" font-weight="bold" fill="#e8edf5">8 C · danger</text>
+<text x="36" y="334" font-size="14" fill="#9fb0c7">Reheated stew (reheat)</text>
+<rect x="36" y="341" width="518.4" height="16" rx="8" fill="#4ade80"/>
+<text x="564.4" y="354" font-size="14" font-weight="bold" fill="#e8edf5">78 C · pass</text>
+<text x="36" y="380" font-size="14" fill="#9fb0c7">Ice cream (freeze)</text>
+<rect x="36" y="387" width="48.0" height="16" rx="8" fill="#4ade80"/>
+<text x="94.0" y="400" font-size="14" font-weight="bold" fill="#e8edf5">-20 C · pass</text>
+<text x="36" y="426" font-size="14" fill="#9fb0c7">Steamed rice (hot-hold)</text>
+<rect x="36" y="433" width="456.0" height="16" rx="8" fill="#4ade80"/>
+<text x="502.0" y="446" font-size="14" font-weight="bold" fill="#e8edf5">65 C · pass</text>
+</svg>
