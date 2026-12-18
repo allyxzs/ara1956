@@ -1,0 +1,44 @@
+{
+  "readings": [
+    {
+      "item": "Chicken breast",
+      "kind": "cook",
+      "temp_c": 76
+    },
+    {
+      "item": "Ground beef",
+      "kind": "cook",
+      "temp_c": 68
+    },
+    {
+      "item": "Cold salad",
+      "kind": "cold-hold",
+      "temp_c": 3.5
+    },
+    {
+      "item": "Soup bain-marie",
+      "kind": "hot-hold",
+      "temp_c": 57
+    },
+    {
+      "item": "Milk jug",
+      "kind": "cold-hold",
+      "temp_c": 8
+    },
+    {
+      "item": "Reheated stew",
+      "kind": "reheat",
+      "temp_c": 78
+    },
+    {
+      "item": "Ice cream",
+      "kind": "freeze",
+      "temp_c": -20
+    },
+    {
+      "item": "Steamed rice",
+      "kind": "hot-hold",
+      "temp_c": 65
+    }
+  ]
+}
